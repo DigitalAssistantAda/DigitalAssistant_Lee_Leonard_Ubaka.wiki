@@ -1,5 +1,3 @@
-Task Tracker 
-
 Jan 22, 2025
 Eltonia 
 - define system functional requirement 
@@ -19,4 +17,5 @@ Brittany
 
 Jan 27, 2025
 - Using Figma for UI mockup (entire team)
+- System architecture diagram 
 
