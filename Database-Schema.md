@@ -1,0 +1,1 @@
+Visit [here](https://dbdiagram.io/d/69817192bd82f5fce26d69a8) for the DB Schema :)
